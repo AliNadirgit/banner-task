@@ -1,0 +1,80 @@
+* { box-sizing: border-box; }
+body { margin: 0 }
+.banner {
+    position: relative;
+    width: 970px;
+    height: 250px;
+    border: 10px solid red;
+    overflow: hidden;
+}
+
+.logo{
+    margin-top: 25px;
+    margin-left: 10px;
+}
+.book1{
+    position: absolute;
+    width: 150px;
+    height: 200px;
+    left: 250px;
+    bottom: 25px;
+    background: url(/banner/img/book1.webp)center/cover;
+}
+.book2{
+    position: absolute;
+    width: 150px;
+    height: 200px;
+    left: 400px;
+    bottom: 25px;
+    background: url(/banner/img/book2.webp)center/cover;
+}
+
+.book3{
+    position: absolute;
+    width: 150px;
+    height: 200px;
+    left: 550px;
+    bottom: 25px;
+    background: url(/banner/img/book3.webp)center/cover;
+}
+.book1, .book2, .book3 {
+    animation: fall linear infinite;
+}
+.book1 { animation-duration: 5s; animation-delay: 1s;}
+.book2 { animation-duration: 5s; animation-delay: 1.5s; }
+.book3 { animation-duration: 5s; animation-delay: 2s; }
+@keyframes fall {
+    from { top: -220px; }   
+    to   { top: 250px; }    
+}
+.link{
+    position: absolute;
+    width: 970px;
+    height: 250px;
+    color: #fff;
+    background-color: red;
+    left: 740px;
+    top: -10px;
+    text-align: left;
+    border-top-left-radius: 120px;
+    border-bottom-left-radius: 120px;
+}
+.link a{
+    position: absolute;
+    top: 110px;
+    left: 60px;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: #fff; 
+    text-decoration: none;
+    font: 400 24px arial;
+    color: red;
+    animation: pulse 3s infinite;
+    transform-origin: center;
+
+}
+@keyframes pulse {
+ 0%   { transform: scale(1); }
+    50%  { transform: scale(1.20); }
+    100% { transform: scale(1); }
+}
